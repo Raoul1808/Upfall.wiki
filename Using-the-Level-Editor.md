@@ -50,6 +50,8 @@ When you press Enter, you enter text edit mode. The text you can enter is limite
 - Spaces
 - A few "special characters" (`-`, `_`, `.`)
 
+Pressing either Escape or Enter will leave text input mode.
+
 To set a new palette, you have to go to the editor menu, select the palette type (Simple, Lerp or Trippy), then open the palette settings and enter the hex codes for the colors you want.
 
 A few notes:
