@@ -22,7 +22,7 @@ It doesn't make much sense, but now that I have built the whole game around it, 
 | Ctrl + T | Save and playtest the current level |
 | Mouse Middle Click | Set the player spawn point |
 | Ctrl + Mouse Middle Click | Set the exit door point |
-| Tab | Switch tilemaps
+| Tab | Cycle tilemaps (Common -> Dark -> Light -> Common) |
 | Escape | Open/Close editor menu (all other shortcuts are disabled while this menu is open) |
 
 ## Tile Picker
