@@ -39,3 +39,24 @@ You can place down tiles with the Left Click, and remove tiles with the Right Cl
 | 6 | Exit Door (only one per level) |
 
 For portals and spikes only, you can change the orientation by pressing the arrow keys.
+
+## Naming your level and setting a color palette
+
+Because text input in this game is a little finicky, I'll explain a bit how it works.
+
+When you press Enter, you enter text edit mode. The text you can enter is limited to this character set:
+- Uppercase letters (A-Z) and lowercase letters (a-z)
+- Digits (0-9)
+- Spaces
+- A few "special characters" (`-`, `_`, `.`)
+
+To set a new palette, you have to go to the editor menu, select the palette type (Simple, Lerp or Trippy), then open the palette settings and enter the hex codes for the colors you want.
+
+A few notes:
+- By default, new levels use a simple black and white palette.
+- Trippy color palettes don't have any settings.
+- Simple color palettes take two colors only.
+- Lerp color palettes take four colors (2 for each world side).
+- All colors must be written in hexadecimal in 6 characters.
+- If the game detects a wrong hex code, the palette won't be saved to the tilemap.
+- Make sure you remember your hex codes if you want to edit them later! The editor does NOT display current palette hex codes when loading the editor scene.
