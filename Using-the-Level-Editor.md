@@ -4,12 +4,11 @@ The game is shipped with the level editor I use to make levels for the game. The
 
 ## Quick rundown of the tilemaps
 
-The game uses 3 tilemaps on each level.
-- The Common Tilemap is used on both the Dark World and the Light World
+The game uses 2 tilemaps on each level.
 - The Dark Tilemap is used exclusively by the Dark World
 - The Light Tilemap is used exclusively by the Light World
 
-It doesn't make much sense, but now that I have built the whole game around it, it's very hard to revert this change. Sorry
+While editing a level, you can switch between both tilemaps by pressing Tab.
 
 ## Shortcuts
 
@@ -22,7 +21,7 @@ It doesn't make much sense, but now that I have built the whole game around it, 
 | Ctrl + T | Save and playtest the current level |
 | Mouse Middle Click | Set the player spawn point |
 | Ctrl + Mouse Middle Click | Set the exit door point |
-| Tab | Cycle tilemaps (Common -> Dark -> Light -> Common) |
+| Tab | Switch tilemaps (Dark <--> Light) |
 | Escape | Open/Close editor menu (all other shortcuts are disabled while this menu is open) |
 
 ## Tile Picker
